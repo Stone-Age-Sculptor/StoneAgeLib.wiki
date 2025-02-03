@@ -25,5 +25,9 @@ In a script that uses the library, use this: `include <StoneAgeLib/StoneAgeLib.s
 
 ## Many thanks
 
-I started with OpenSCAD in 2022 and it turns out to be the best design tool for me. My gratitude goes out to the OpenSCAD team for the effort they put in such a great tool.  
-If you are looking specifically for a OpenSCAD library with a CC0 license, then I like to mention the [UB.scad library](https://github.com/UBaer21/UB.scad). It is more advanced than my library and I try to add things to my library that are not already in the UB.scad library.
+I started with OpenSCAD in 2022 and it turns out to be the best design tool for me. My gratitude goes out to the OpenSCAD team for the effort they put in such a great tool.
+
+## Other OpenSCAD libraries with the CC0 license
+
+If you are looking specifically for a OpenSCAD library with a CC0 license, then I like to mention the [UB.scad library](https://github.com/UBaer21/UB.scad). It is more advanced than my library and I try to add things to my library that are not already in the UB.scad library.  
+More libraries can be found in the list on the website of OpenSCAD: https://openscad.org/libraries.html
