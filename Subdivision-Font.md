@@ -28,7 +28,7 @@ The function text_subdivision() is somewhat similar to the text() function of Op
 | spacing | The spacing between characters. A value of 1 is the default. |
 | line_spacing | The spacing between lines. |
 | method | The method for subdivision. At this moment there are two methods: "1path" and "weightedpath". |
-| smooth | The number of iterations for the subdivision. A value of 2 is coars, a value of 5 is more than enough. |
+| smooth | The number of iterations for the subdivision. A value of 2 is coarse, a value of 5 is more than enough. |
 
 ### FontDesigner(font,weight,slanting,method,smooth)
 
