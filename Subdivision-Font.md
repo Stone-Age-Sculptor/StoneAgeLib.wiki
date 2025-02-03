@@ -30,7 +30,6 @@ The function text_subdivision() is somewhat similar to the text() function of Op
 | method | The method for subdivision. At this moment there are two methods: "1path" and "weightedpath". |
 | smooth | The number of iterations for the subdivision. A value of 2 is coars, a value of 5 is more than enough. |
 
-
 ### FontDesigner(font,weight,slanting,method,smooth)
 
 The function FontDesigner() is used to design the characters. It shows all the characters of that font and also shows the control points and how the character is created.  
@@ -44,3 +43,7 @@ The parameters are the same as in the function above.
 | method | The method for subdivision. |
 | smooth | The number of subdivision iterations. |
 
+Below is the "Subdivision Font". The font definition is a mix of normal and UTF-8 characters and the order in which they are defined does not matter.  
+The red dots are the control points.
+
+![wikiFontDesigner](https://github.com/user-attachments/assets/18a3ea8b-018e-496c-99f7-5a799457d189)
