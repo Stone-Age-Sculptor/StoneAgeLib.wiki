@@ -1,0 +1,29 @@
+# StoneAgeLib
+
+All sorts of scripts for OpenSCAD.  
+An important aspect of this library is the CC0 (Public Domain) license.
+
+***
+
+## Index
+
+* Subdivision Font
+* Shadow
+* Turtle
+* Texture
+* Extrude
+* Tangent Lines to a Circle
+* String manipulation
+* Shapes
+
+***
+
+## How to install
+The easiest way to install the library is by starting OpenSCAD. In the menu is a option "Show Library Folder...". Download the zip file from Github by using the button "<> Code" and selecting "Download ZIP". Unpack the zip file in the Library Folder and change the folder name to "StoneAgeLib" if needed.
+
+In a script that uses the library, use this: `include <StoneAgeLib/StoneAgeLib.scad>`
+
+## Many thanks
+
+I started with OpenSCAD in 2022 and it turns out to be the best design tool for me. My gratitude goes out to the OpenSCAD team for the effort they put in such a great tool.  
+If you are looking specifically for a OpenSCAD library with a CC0 license, then I like to mention the [UB.scad library](https://github.com/UBaer21/UB.scad). It is more advanced than my library and I try to add things to my library that are not already in the UB.scad library.
