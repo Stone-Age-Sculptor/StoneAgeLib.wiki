@@ -16,6 +16,7 @@ An important aspect of this library is the CC0 (Public Domain) license.
 * [Smoothing](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Smoothing) (subdivision, rounding, inverse minkowski)
 * [Strings and lists](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Strings-and-lists)
 * [Tangent Lines to a Circle](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Tangent-Lines-to-a-Circle)
+* Shapes
 
 ***
 
