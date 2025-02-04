@@ -10,7 +10,7 @@ An important aspect of this library is the CC0 (Public Domain) license.
 * [Subdivision Font](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Subdivision-Font)
 * [Shadow2D](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Shadow2D)
 * [Turtle](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Turtle)
-* Texture
+* [Texture](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Texture)
 * Extrude
 * Tangent Lines to a Circle
 * String manipulation
