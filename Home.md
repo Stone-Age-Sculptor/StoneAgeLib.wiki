@@ -12,6 +12,7 @@ An important aspect of this library is the CC0 (Public Domain) license.
 * [Turtle](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Turtle)
 * [Texture](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Texture)
 * Extrude
+* Smooth (subdivision, rounding, smoothing)
 * Tangent Lines to a Circle
 * String manipulation
 * Shapes
