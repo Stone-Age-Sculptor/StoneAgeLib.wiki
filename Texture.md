@@ -4,7 +4,7 @@ OpenSCAD can create textures, sometimes with math, sometimes with many iteration
 
 ### FlexHex(l,w,h,grid,gap,irregularity,s)
 
-The flexible hexagon pattern is created by Steve Degroof. It is used in his design on Printables ([Irregular Grid Flexible Sheet](https://www.printables.com/model/222827-irregular-grid-flexible-sheet)) and on Thingiverse ([Irregular Grid Flexible Sheet](https://www.thingiverse.com/thing:5406876)) with license CC0. I like it a lot, therefor I added it to my library and hopefully many others can enjoy the irregular grid pattern.
+The flexible hexagon pattern is created by Steve Degroof. It is used in his design on Printables ([Irregular Grid Flexible Sheet](https://www.printables.com/model/222827-irregular-grid-flexible-sheet)) and on Thingiverse ([Irregular Grid Flexible Sheet](https://www.thingiverse.com/thing:5406876)) with license CC0. I like it a lot, therefor I added it to my library and hopefully even more people can enjoy the irregular grid pattern.
 
 | Parameter | Description |
 | --- | --- |
