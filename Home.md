@@ -13,7 +13,7 @@ An important aspect of this library is the CC0 (Public Domain) license.
 * [Texture](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Texture)
 * [Extrude](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Extrude)
 * [Color](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Color)
-* Smooth (subdivision, rounding, smoothing)
+* [Smoothing](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Smoothing) (subdivision, rounding, inverse minkowski)
 * Tangent Lines to a Circle
 * String manipulation
 * Shapes
