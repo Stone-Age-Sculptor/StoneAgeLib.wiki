@@ -22,7 +22,7 @@ An important aspect of this library is the CC0 (Public Domain) license.
 ## How to install
 The easiest way to install the library is by starting OpenSCAD. In the menu is a option "Show Library Folder...". Download the zip file from Github by using the button "<> Code" and selecting "Download ZIP". Unpack the zip file in the Library Folder and change the folder name to "StoneAgeLib" if needed.
 
-In a script that uses the library, use this: `include <StoneAgeLib/StoneAgeLib.scad>`
+In a script that uses the library, it can be included like this: `include <StoneAgeLib/StoneAgeLib.scad>`
 
 ## Many thanks
 
