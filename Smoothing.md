@@ -59,6 +59,8 @@ In the picture below is the test shape at the top, in the middle is subdivision 
 
 ![wikiSubdivision](https://github.com/user-attachments/assets/99521292-e78a-4437-8b21-a781658595b8)
 
+The [library UB.scad](https://github.com/UBaer21/UB.scad) has a Rund() function that can set the edges of a polygon to chamfer or fillet.
+
 ### cylinder_fillet(h,r,d,fillet,fillet_top,fillet_bottom,printable)
 
 A cylinder with rounded edges or a outward fillet to attach it to a flat surface. Since a cylinder is round, a torus is used for the fillet. As an extra, the bottom can have a edge of 45 degrees to make it printable without support.
