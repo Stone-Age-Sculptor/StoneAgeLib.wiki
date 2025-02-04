@@ -1,0 +1,1 @@
+The Shadow2D() function creates a 2D shadow for any 2D shape.
