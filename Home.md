@@ -14,7 +14,7 @@ An important aspect of this library is the CC0 (Public Domain) license.
 * [Extrude](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Extrude)
 * [Color](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Color)
 * [Smoothing](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Smoothing) (subdivision, rounding, inverse minkowski)
-* Strings and lists
+* [Strings and lists](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Strings-and-lists)
 * Tangent Lines to a Circle
 
 ***
