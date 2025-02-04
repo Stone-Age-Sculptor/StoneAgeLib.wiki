@@ -30,6 +30,36 @@ The function text_subdivision() is somewhat similar to the text() function of Op
 | method | The method for subdivision. At this moment there are two methods: "1path" and "weightedpath". |
 | smooth | The number of iterations for the subdivision. A value of 2 is coarse, a value of 5 is more than enough. |
 
+If a character is not available in the font, then the default "Subdivision Font" is used. The example below shows that the "Subdivision Classic Font" has only uppercase characters, the other characters are from the default font:
+
+![wikiFontFonts](https://github.com/user-attachments/assets/02543dc9-0bfc-4458-92e0-3e47fda314b1)
+
+New lines and tabs are supported.
+```
+text_subdivision("Multiline and tab are supported.\nNext line.\n\tFirst tab position\n\t\tSecond tab position.");
+```
+![wikiFontNewLineTab](https://github.com/user-attachments/assets/6239ae72-ed56-4130-980b-946eaab8bfdb)
+
+Slanting can be left leaning with a negative value or right leaning with a positive value. A value of 1 results in an angle of 45 degrees. A normal value might be 0.3 for italics.
+
+![wikiFontSlanting](https://github.com/user-attachments/assets/477f49bd-5fb6-4df8-8544-5896b7bf02f8)
+
+The weight is the width of the lines. A normal value is 1.3.
+
+![wikiFontWeight](https://github.com/user-attachments/assets/3d8dbbcb-548a-4873-b91d-641406850551)
+
+A weight with a small value can be used to make tubes.
+```
+minkowski()
+{
+  linear_extrude(0.001)
+    text_subdivision("ABC",weight=0.001,smooth=4);
+  sphere(1,$fn=20);
+}
+```
+
+![wikiFontTubes](https://github.com/user-attachments/assets/4ac1cd8e-80c8-4dbc-8e07-d7c7d784dcea)
+
 ### FontDesigner(font,weight,slanting,method,smooth)
 
 The function FontDesigner() is used to design the characters. It shows all the characters of that font and also shows the control points and how the character is created.  
