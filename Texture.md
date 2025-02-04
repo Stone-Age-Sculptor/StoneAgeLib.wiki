@@ -52,7 +52,7 @@ Example script: [DemonstrationTexture.scad](https://github.com/Stone-Age-Sculpto
 ## Blobs
 
 By using the subdivision of this library with irregular rectangles, it is possible to create random blobs in 2D.  
-My goal is to be able to create a 3D model with separate parts to set a fuzzy skin only on the blobs. 
+My goal is to be able to create a 3D model with separate parts to set a fuzzy skin in the slicer for only the blobs. 
 
 Example script: [DemonstrationBlobs.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationBlobs.scad)
 
