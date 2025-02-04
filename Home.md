@@ -8,7 +8,7 @@ An important aspect of this library is the CC0 (Public Domain) license.
 ## Index
 
 * [Subdivision Font](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Subdivision-Font)
-* Shadow
+* [Shadow2D](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Shadow2D)
 * Turtle
 * Texture
 * Extrude
