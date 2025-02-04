@@ -1,5 +1,3 @@
-# Subdivision Font
-
 The Subdivision Font is created with control points for each character. The curves of the character are created with a subdivision function.  
 The "font" is therefor a list of control points. It is not a ttf file. That is intentional, because now the resulting shape can be altered in the script.  
 The font has curves and lines that have the same width everywhere.
