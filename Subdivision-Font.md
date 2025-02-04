@@ -28,6 +28,8 @@ The function text_subdivision() is somewhat similar to the text() function of Op
 | method | The method for subdivision. At this moment there are two methods: "1path" and "weightedpath". |
 | smooth | The number of iterations for the subdivision. A value of 2 is coarse, a value of 5 is more than enough. |
 
+Example script: [DemonstrationFont.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationFont.scad)
+
 If a character is not available in the font, then the default "Subdivision Font" is used. The example below shows that the "Subdivision Classic Font" has only uppercase characters, the other characters are from the default font:
 
 ![wikiFontFonts](https://github.com/user-attachments/assets/02543dc9-0bfc-4458-92e0-3e47fda314b1)
@@ -70,6 +72,8 @@ The parameters are the same as in the function above.
 | slanting | Tilt the characters to the right or left. |
 | method | The method for subdivision. |
 | smooth | The number of subdivision iterations. |
+
+Example script: [DemonstrationFontDesigner.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationFontDesigner.scad)
 
 Below is the "Subdivision Font" as shown by the FontDesigner() function. The font definition is a mix of normal and UTF-8 characters and the order in which they are defined does not matter.  
 The red dots are the control points.
