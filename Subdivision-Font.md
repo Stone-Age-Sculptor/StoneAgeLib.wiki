@@ -4,9 +4,9 @@ The font has curves and lines that have the same width everywhere.
 
 There are three fonts at this moment.
 
-* Subdivision Font, the standard font.
-* Subdivision Stencil Font, for creating a stencil for painting for example.
-* Subdivision Classic Font, only uppercase letters at the moment.
+* "Subdivision Font". The standard font.
+* "Subdivision Stencil Font". For creating a stencil for painting for example.
+* "Subdivision Classic Font". Only uppercase letters at the moment.
 
 ## Functions
 
