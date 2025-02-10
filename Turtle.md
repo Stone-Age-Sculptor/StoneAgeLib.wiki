@@ -2,7 +2,7 @@
 
 The turtle can create a 2D shape in a different way. It is possible to create a complex design with a simple syntax.
 
-Image a turtle that accepts commands like: forward 5 steps, turn left, forward 3 steps, turn right, and so on.  
+Imagine a turtle that accepts commands like: forward 5 steps, turn left, forward 3 steps, turn right, and so on.  
 Those commands can be put in a list in OpenSCAD. The library function TurtleToPath() converts those commands into a path (a list of coordinates). That list can be drawn as a curve with the function DrawPath() or that list can be used with a polygon.
 
 ## Functions
