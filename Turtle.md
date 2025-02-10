@@ -1,3 +1,5 @@
+![wikiTurtleLogo](https://github.com/user-attachments/assets/8933434b-b245-435c-8b86-cf403f9f4653)
+
 The turtle can create a 2D shape in a different way. It is possible to create a complex design with a simple syntax.
 
 Image a turtle that accepts commands like: forward 5 steps, turn left, forward 3 steps, turn right, and so on.  
