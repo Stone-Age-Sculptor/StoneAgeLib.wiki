@@ -16,23 +16,30 @@ The function text_subdivision() is somewhat similar to the text() function of Op
 
 | Parameter | Description |
 | --- | --- |
-| text | The text to write. |
-| size | This is not implemented at the moment. The scale() function can be used to make it larger or smaller. The default size is 10. |
-| font | The name of the font. For example "Subdivision Font". |
-| weight | The weight or thickness of the font. It is the width of the lines to draw the character. |
-| slanting | A positive value for italics and a negative value for left leaning italics. |
+| text | The text to write. A parameter `t` can be used instead of `text`, but `text` is preferred. |
+| size | The size of the text. The default size is 10. |
+| font | The name of the font. The default is "Subdivision Font". |
 | halign | Not fully implement. |
 | valign | Not implement. |
-| spacing | The spacing between characters. A value of 1 is the default. |
-| line_spacing | The spacing between lines. |
+| spacing | The spacing between characters. A value of 1 is the default. A negative value is allowed. |
+| line_spacing | The spacing between lines when the `\n` is used. A negative value is allowed. |
+| weight | The weight or thickness of the font. It is the width of the lines to draw the character with the default size of 10. Default 1, but a value of 1.3 might give a better result. |
+| slant | A positive value for italics and a negative value for left leaning italics. |
 | method | The method for subdivision. At this moment there are two methods: "1path" and "weightedpath". |
 | smooth | The number of iterations for the subdivision. A value of 2 is coarse, a value of 5 is more than enough. |
+| fontdefinition | A list of user font definitions. |
+| custom | Set to true to render the shapes of the characters with a custom function. Default false. An example is in the library file "font.scad". |
 
-Example script: [DemonstrationFont.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationFont.scad)
+Example script: [DemonstrationFont.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationFont.scad)  
+The script shows this result:
 
-If a character is not available in the font, then the default "Subdivision Font" is used. The example below shows that the "Subdivision Classic Font" has only uppercase characters, the other characters are from the default font:
+![wikiDemonstrationFont](https://github.com/user-attachments/assets/109e733a-a8b1-4972-852d-79f8b13a107b)
 
-![wikiFontFonts](https://github.com/user-attachments/assets/02543dc9-0bfc-4458-92e0-3e47fda314b1)
+There are two lines with "Test". The upper one has a weight of 2. That is the thickness of the curves for the default size of 10. The lower one has a tiny weight but a offset with 1 is used over the text. The result is the same.
+
+If a character is not available in the font, then the default "Subdivision Font" is used. The example below shows that the "Subdivision Stencil Font" uses characters from the default font that didn't need their own definition:
+
+![wikiFontFonts](https://github.com/user-attachments/assets/5f3456b7-5c4f-4091-a44a-cf7ed44cdf2b)
 
 New lines and tabs are supported.
 ```
@@ -69,17 +76,37 @@ The parameters are the same as in the function above.
 | --- | --- |
 | font | The name of the font. |
 | weight | The weight or thickness of the font. |
-| slanting | Tilt the characters to the right or left. |
+| slant | Tilt the characters to the right or left. |
 | method | The method for subdivision. |
 | smooth | The number of subdivision iterations. |
+| fontdefinition | A list of user font defintions. |
 
 Example script: [DemonstrationFontDesigner.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationFontDesigner.scad)
 
-Below is the "Subdivision Font" as shown by the FontDesigner() function. The font definition is a mix of normal and UTF-8 characters and the order in which they are defined does not matter.  
-The red dots are the control points.
-The superscript and subscript numbers are included to be able to show a chemical formula or a mathematical notation.
+Below are the three fonts as shown by the FontDesigner() function. Those are the available characters from the library version 3, February 22, 2025.  
+The font definition is a mix of normal and UTF-8 characters and the order in which they are defined does not matter.  
+The red dots are the control points.  
+The superscript and subscript numbers are included to be able to show a chemical notation or a mathematical formula.
 
-![wikiFontDesigner](https://github.com/user-attachments/assets/18a3ea8b-018e-496c-99f7-5a799457d189)
+![wikiFontDesigner1](https://github.com/user-attachments/assets/74f53892-b317-444d-a1b7-011bb20cb8df)
+
+![wikiFontDesigner2](https://github.com/user-attachments/assets/ca99ccb2-a945-474b-9c58-d1c1b058b4a8)
+
+![wikiFontDesigner3](https://github.com/user-attachments/assets/d719f7c0-d21a-454c-b523-43b70725bc17)
+
+## Advanced usage
+
+The function "text_subdivision()" has a parameter to add a list of custom font definitions. It can be used for a custom font, but also to replace one or a few characters.  
+
+Example script: [DemonstrationFontDefinition.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationFontDefinition.scad)
+
+Result:
+
+![wikiDemonstrationFontDefinition](https://github.com/user-attachments/assets/d07b78dc-5a46-402f-b7bf-50bff43bbdef)
+
+The blue text "Hello" shows the text in a normal way.  
+The green "Hello" has the "H" and the "o" replaced by custom definitions.  
+The red wave shape makes use of a private UTF-8 character in a custom font definition.
 
 ## Other fonts that are created in OpenSCAD
 
