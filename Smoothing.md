@@ -64,7 +64,7 @@ In the picture below is the test shape at the top, in the middle is subdivision 
 
 The subdivision is not limited to 2D. A 3D shape with 3D control points can be used as well.
 
-Example: [DemonstrationTube.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationTube.scad)
+Example: [DemonstrationTubes.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationTubes.scad)
 
 Result:
 
