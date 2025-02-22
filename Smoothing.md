@@ -40,7 +40,7 @@ The Subdivision() function takes a list of points (often called "control points"
 | divisions | The number of iterations, 2 is okay for small parts, 5 is more than enough. |
 | method | The selected method for subdivision, either for a closed polygon or a open path. |
 
-There are two methods for subdivision: "1" or "weighted". The "1" is a basic 1,1 subdivision and the "weighted" is my own subdivision. I tinkered with the values until the four points of a square results into a circle.
+There are two methods for subdivision: "1" or "weighted". The "1" is a basic 1,1 subdivision and the "weighted" is my own subdivision. I tinkered with the values until the four points of a square results into a circle and called it "weighted".
 For an open path, the method is "1path" or "weightedpath".
 
 Usage:
@@ -59,7 +59,18 @@ In the picture below is the test shape at the top, in the middle is subdivision 
 
 ![wikiSubdivision](https://github.com/user-attachments/assets/99521292-e78a-4437-8b21-a781658595b8)
 
-The [library UB.scad](https://github.com/UBaer21/UB.scad) has a Rund() function that can set the edges of a polygon to chamfer or fillet.
+> [!NOTE]
+> The [library UB.scad](https://github.com/UBaer21/UB.scad) has a Rund() function that can set the edges of a polygon to chamfer or fillet.
+
+The subdivision is not limited to 2D. A 3D shape with 3D control points can be used as well.
+
+Example: [DemonstrationTube.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationTube.scad)
+
+Result:
+
+![wikiTubes](https://github.com/user-attachments/assets/ed6e371b-e66a-413c-8f1b-c0b9854bad7b)
+
+The turquoise tube in the middle is made with subdivision.
 
 ### cylinder_fillet(h,r,d,fillet,fillet_top,fillet_bottom,printable)
 
