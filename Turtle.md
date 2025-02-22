@@ -5,6 +5,9 @@ The turtle can create a 2D shape in a different way. It is possible to create a 
 Imagine a turtle that accepts commands like: forward 5 steps, turn left, forward 3 steps, turn right, and so on.  
 Those commands can be put in a list in OpenSCAD. The library function TurtleToPath() converts those commands into a path (a list of coordinates). That list can be drawn as a curve with the function DrawPath() or that list can be used with a polygon.
 
+> [!NOTE]
+> The picture of the turtle was created with [DemonstrationTurtleLogo.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationTurtleLogo.scad) and makes use of the Subdivision Font and the Shadow functions.
+
 ## Functions
 
 ### TurtleToPath(turtlelist,accuracy)
@@ -42,6 +45,27 @@ Result of the OpenSCAD script:
 Result of the Python script:
 
 ![wikiTurtlePython](https://github.com/user-attachments/assets/cef0a3ac-7684-4a79-a5ac-024acdf2092a)
+
+When the list of turtle commands is generated with a function, then the function can be recursive.  
+Example: [DemonstrationTurtleRecursive.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationTurtleRecursive.scad)
+
+Result:
+
+![wikiTurtleRecursive](https://github.com/user-attachments/assets/680f70ae-1aa5-4246-86b7-9a10ffb684a1)
+
+The OpenSCAD function rands() can be used for a random shape.  
+Example: [DemonstrationTurtleRandom.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationTurtleRandom.scad)
+
+Result:
+
+![wikiTurtleRandom](https://github.com/user-attachments/assets/8b1dfc5b-9b0b-4355-bf5d-1116d5e36f17)
+
+Creating round corners is easy with Turtle graphics. This is a rim of a car wheel. Only the profile is made with a Turtle. The holes are made in a normal way.  
+Example: [DemonstrationTurtleRim.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationTurtleRim.scad)
+
+Result:
+
+![wikiTurtleRim](https://github.com/user-attachments/assets/a74306bb-68af-42d9-a90b-4db2f01f0aa2)
 
 ## The BOSL2 library has a turtle for 2D and 3D
 
