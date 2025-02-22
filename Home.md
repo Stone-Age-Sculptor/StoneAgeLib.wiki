@@ -8,12 +8,13 @@ An important aspect of this library is the CC0 (Public Domain) license.
 ## Index
 
 * [Subdivision Font](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Subdivision-Font)
-* [Shadow2D](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Shadow2D)
 * [Turtle](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Turtle)
+* [Smoothing](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Smoothing) (subdivision, rounding, inverse minkowski)
+* [Shadow2D](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Shadow2D)
+* [Perspective](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Perspective)
 * [Texture](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Texture)
 * [Extrude](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Extrude)
 * [Color](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Color)
-* [Smoothing](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Smoothing) (subdivision, rounding, inverse minkowski)
 * [Strings and lists](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Strings-and-lists)
 * [Tangent Lines to a Circle](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Tangent-Lines-to-a-Circle)
 * Shapes
