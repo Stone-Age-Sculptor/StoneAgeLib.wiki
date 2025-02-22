@@ -90,7 +90,7 @@ Example: [DemonstrationCylinder.scad](https://github.com/Stone-Age-Sculptor/Ston
 
 Result of the example:
 
-![DemonstrationCylinder](https://github.com/user-attachments/assets/4616733f-6a8f-4cd7-90da-abb8f0ac5d09)
+![DemonstrationCylinder](https://github.com/user-attachments/assets/9d38afba-2132-493f-988e-33951cc4e167)
 
 ### InverseMinkowski(radius,extra)
 
