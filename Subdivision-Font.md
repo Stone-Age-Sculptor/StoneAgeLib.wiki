@@ -86,7 +86,8 @@ Example script: [DemonstrationFontDesigner.scad](https://github.com/Stone-Age-Sc
 Below are the three fonts as shown by the FontDesigner() function. Those are the available characters from the library version 3, February 22, 2025.  
 The font definition is a mix of normal and UTF-8 characters and the order in which they are defined does not matter.  
 The red dots are the control points.  
-The superscript and subscript numbers are included to be able to show a chemical notation or a mathematical formula.
+The characters are designed for a height of 10, but there are no rules for the size or the shape.  
+The UTF-8 superscript and UTF-8 subscript numbers are included to be able to show a chemical notation or a mathematical formula.
 
 ![wikiFontDesigner1](https://github.com/user-attachments/assets/74f53892-b317-444d-a1b7-011bb20cb8df)
 
