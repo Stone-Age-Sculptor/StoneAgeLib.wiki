@@ -6,7 +6,7 @@ There are three fonts at this moment.
 
 * "Subdivision Font". The standard font.
 * "Subdivision Stencil Font". For creating a stencil for painting for example.
-* "Subdivision Classic Font". Only uppercase letters at the moment.
+* "Subdivision Classic Font". Only a...z and A...Z are defined.
 
 ## Functions
 
