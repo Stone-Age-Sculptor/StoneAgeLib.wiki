@@ -28,7 +28,7 @@ The function text_subdivision() is somewhat similar to the text() function of Op
 | method | The method for subdivision. At this moment there are two methods: "1path" and "weightedpath". |
 | smooth | The number of iterations for the subdivision. A value of 2 is coarse, a value of 5 is more than enough. |
 | fontdefinition | A list of user font definitions. |
-| custom | Set to true to render the shapes of the characters with a custom function. Default false. An example is in the library file "font.scad". |
+| custom | Set to true to render the shapes of the characters with a custom function. Default false. An example is in the library file "font.scad". It is for future use, for example to make rough irregular shapes. |
 
 Example script: [DemonstrationFont.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationFont.scad)  
 The script shows this result:
