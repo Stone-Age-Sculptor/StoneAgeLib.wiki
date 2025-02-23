@@ -35,7 +35,7 @@ The script shows this result:
 
 ![wikiDemonstrationFont](https://github.com/user-attachments/assets/109e733a-a8b1-4972-852d-79f8b13a107b)
 
-There are two lines with "Test". The upper one has a weight of 2. That is the thickness of the curves for the default size of 10. The lower one has a tiny weight but a offset with 1 is used over the text. The result is the same.
+There are two lines with "Test". The upper one has a weight of 2. That is the thickness of the curves for the default size of 10. The lower one has a tiny weight but a offset() with 1 is used over the text. The result is the same.
 
 If a character is not available in the font, then the default "Subdivision Font" is used. The example below shows that the "Subdivision Stencil Font" uses characters from the default font that didn't need their own definition:
 
