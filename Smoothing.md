@@ -72,6 +72,8 @@ Result:
 
 The turquoise tube in the middle is made with subdivision.
 
+My [Bottle Designer](https://www.printables.com/model/1071872-bottle-designer-openscad) at Printables.com is a full example of the subdivision function. The Bottle Designer has also the license CC0 (Public Domain).
+
 ### cylinder_fillet(h,r,d,fillet,fillet_top,fillet_bottom,printable)
 
 A cylinder with rounded edges or a outward fillet to attach it to a flat surface. Since a cylinder is round, a torus is used for the fillet. As an extra, the bottom can have a edge of 45 degrees to make it printable without support.
