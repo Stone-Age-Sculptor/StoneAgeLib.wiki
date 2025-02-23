@@ -67,7 +67,12 @@ Result:
 
 ![wikiTurtleRim](https://github.com/user-attachments/assets/a74306bb-68af-42d9-a90b-4db2f01f0aa2)
 
-## The BOSL2 library has a turtle for 2D and 3D
+## Other Turtle graphics in OpenSCAD
 
-Note that the [BOSL2 library](https://github.com/BelfrySCAD/BOSL2) (BSD-2-Clause license) has a more sophisticated turtle for both 2D and 3D.
-My goal was to make its usage similar to the Python Turtle graphics. I build the code from scratch.
+I build my own Turtle graphics in OpenSCAD from scratch. My goal was to make its usage similar to the Python Turtle graphics. Then I found out that there are at least six other Turtle graphics libraries in OpenSCAD. The advantage of my library is the CC0 (Public Domain) license.
+
+The [BOSL2 library](https://github.com/BelfrySCAD/BOSL2) (BSD-2-Clause license) has a more sophisticated turtle for both 2D and 3D.  
+The 2D Turtle documentation is part of the functions for a path: https://github.com/BelfrySCAD/BOSL2/wiki/Tutorial-Paths#turtle-graphics  
+The 3D Turtle has its own page in the wiki with many examples: https://github.com/BelfrySCAD/BOSL2/wiki/turtle3d.scad
+
+A nice example of Turtle graphics is the "stackable square bowl" by Github user [phildubach](https://github.com/phildubach) with the [openscad-turtle](https://github.com/phildubach/openscad-turtle) (GPL-3.0 license) script.
