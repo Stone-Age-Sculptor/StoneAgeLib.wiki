@@ -76,3 +76,7 @@ The 2D Turtle documentation is part of the functions for a path: https://github.
 The 3D Turtle has its own page in the wiki with many examples: https://github.com/BelfrySCAD/BOSL2/wiki/turtle3d.scad
 
 A nice example of Turtle graphics is the "stackable square bowl" by Github user [phildubach](https://github.com/phildubach) with the [openscad-turtle](https://github.com/phildubach/openscad-turtle) (GPL-3.0 license) script.
+
+## The L-system is somewhat similar to Turtle graphics
+
+The L-system is somewhat similar to recursive Turtle graphics. The position of the Turtle can be push onto the stack to continue from there on later on. Examples of 3D L-system: https://openhome.cc/eGossip/OpenSCAD/lib3x-lsystem3.html
