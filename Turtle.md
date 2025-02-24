@@ -80,3 +80,7 @@ A nice example of Turtle graphics is the "stackable square bowl" by Github user 
 ## The L-system is somewhat similar to Turtle graphics
 
 The L-system is somewhat similar to recursive Turtle graphics. The position of the Turtle can be push onto the stack to continue from there on later on. Examples of 3D L-system: https://openhome.cc/eGossip/OpenSCAD/lib3x-lsystem3.html
+
+## AI
+
+As of February 2025, the Microsoft Copilot is able to make working Python Turtle graphics scripts. It is not always possible to translate those to the Turtle graphics of this library.
