@@ -16,4 +16,5 @@ Example script: [DemonstrationPerspective.scad](https://github.com/Stone-Age-Scu
 
 Result:
 
-![wikiPerspective](https://github.com/user-attachments/assets/3e5357b5-e95b-498b-8407-ae0eb96a70a9)
+![wikiPerspective](https://github.com/user-attachments/assets/0e8b51e2-33e0-4eb8-9e39-44eceb4529ee)
+
