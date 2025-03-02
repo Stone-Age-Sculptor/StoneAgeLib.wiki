@@ -34,6 +34,7 @@ The commands for the turtle are:
 | SETY | y | Change y for the absolution position. Everything else stays the same. |
 | SETHEADING | angle | Set the heading to the absolute angle. The turtle stays in its position. |
 | STAMP | | Draw a stamp in this location. The default stamp is an arrow. |
+| TELEPORT | x,y | The TELEPORT command goes to the new location without drawing a line. At this moment, the TELEPORT command is only possible as the first command in the list. |
 
 Example script: [DemonstrationTurtle.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationTurtle.scad)  
 Similar Python script: [Turtle.py](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/Turtle.py)
@@ -60,7 +61,16 @@ Result:
 
 ![wikiTurtleRandom](https://github.com/user-attachments/assets/8b1dfc5b-9b0b-4355-bf5d-1116d5e36f17)
 
-Creating round corners is easy with Turtle graphics. This is a rim of a car wheel. Only the profile is made with a Turtle. The holes are made in a normal way.  
+After using Turtle graphics for some time, I found that it can be used make a good profile in a short time.  
+For example for a pipe fitting.  
+Example: [DemonstrationTurtlePipeFitting.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationTurtlePipeFitting.scad)
+
+Result:
+
+![wikiTurtlePipeFitting](https://github.com/user-attachments/assets/4515771a-2a24-402a-89cd-77df295f76c5)
+
+The next example is a rim of a car wheel. Only the profile is made with a Turtle. The holes are made in a normal way.  
+This profile might be too complex for a Turtle. Changing a single edge will change the whole profile and it is not clear which edge belongs to which command for the Turtle.    
 Example: [DemonstrationTurtleRim.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationTurtleRim.scad)
 
 Result:
