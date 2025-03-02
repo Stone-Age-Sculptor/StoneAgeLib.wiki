@@ -11,6 +11,7 @@ An important aspect of this library is the CC0 (Public Domain) license.
 * [Turtle](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Turtle)
 * [Smoothing](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Smoothing) (subdivision, rounding, inverse minkowski)
 * [Shadow2D](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Shadow2D)
+* [7-Segment Display](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/7‐Segment-Display)
 * [Perspective](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Perspective)
 * [Texture](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Texture)
 * [Extrude](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Extrude)
