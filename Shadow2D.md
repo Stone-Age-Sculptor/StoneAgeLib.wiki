@@ -19,12 +19,17 @@ Result from the example script:
 
 ![DemonstrationTextShadow](https://github.com/user-attachments/assets/51446d51-a0d7-41ab-8a50-a930fb8fef1e)
 
-Tip: The combination of some curly fonts with a shadow give the most beautiful results.
-
 Below is a zoomed-in picture that shows the multiple use of the function Shadow2D on a text.  
 The original text is dark yellow. The black at the bottom is the normal shadow. The light yellow and white on top are two highlights.
 
 ![WikiShadowZoomIn](https://github.com/user-attachments/assets/b57210d1-64fd-48bc-a250-7b1bd31fce1a)
 
+The most beautiful result is in my opinion the combination of a shadow with some curly fonts.  
+The example below uses the "Magiera Script" font by "The Trending Fonts". It is a Public Domain font, available for example from https://www.dafont.com/magiera-script.font. I have added a copy of that font in the examples folder.  
+The example also uses the heart shape from the library and the lattice pattern from the library.
 
+Example script: [DemonstrationShadowHeart.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationShadowHeart.scad)
 
+Result:
+
+![wikiShadowHeart](https://github.com/user-attachments/assets/2181b430-4432-479b-a1ce-22a16b249310)
