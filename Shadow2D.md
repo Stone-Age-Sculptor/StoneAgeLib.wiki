@@ -33,3 +33,15 @@ Example script: [DemonstrationShadowHeart.scad](https://github.com/Stone-Age-Scu
 Result:
 
 ![wikiShadowHeart](https://github.com/user-attachments/assets/2181b430-4432-479b-a1ce-22a16b249310)
+
+When only the shadow of a text is used, then an artistic style can be made with text.  
+The example below uses the "Overload" font by Typodermic Fonts. That font is released into the Public Domain with a CC0 license. The font is included with the example.
+
+> [!NOTE]
+> The Typodermic Fonts can be found at https://typodermicfonts.com Beside the normal fonts that need a license, there are also free fonts. Some of the free fonts can be used for free and some fonts are released into the Public Domain with a CC0 license. There are hundreds of fonts in the Public Domain group.
+
+Example script: [DemonstrationShadowOnly.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationShadowOnly.scad)
+
+Result:
+
+![wikiShadowOnly](https://github.com/user-attachments/assets/a852b658-01da-45ea-8321-dc67b2a66fd3)
