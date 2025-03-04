@@ -31,7 +31,12 @@ In a script that uses the library, it can be included like this: `include <Stone
 
 I started with OpenSCAD in 2022 and it turns out to be the best design tool for me. My gratitude goes out to the OpenSCAD team for the effort they put in such a great tool.
 
-## Other OpenSCAD libraries with the CC0 license
+## Other OpenSCAD libraries with a CC0 license
 
 If you are looking specifically for a OpenSCAD library with a CC0 license, then I like to mention the [UB.scad library](https://github.com/UBaer21/UB.scad). It is more advanced than my library and I try to add things to my library that are not already in the UB.scad library.  
 More libraries can be found in the list on the website of OpenSCAD: https://openscad.org/libraries.html
+
+## Other fonts with a CC0 license
+
+This library provides a few fonts and like the library, they have also the CC0 license (Public Domain). They are made with control points and a subdivision path. Because of that, they have a similar style.  
+If you are looking for other fonts with a CC0 license, then I recommend the Public Domain fonts from Typodermic Fonts: https://typodermicfonts.com/. The website has fonts with a license that should be paid for, but also free fonts. Some of the free fonts are released into the Public Domain with a CC0 license. The group of Public Domain fonts has more than 700 fonts.
