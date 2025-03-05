@@ -18,7 +18,7 @@ An important aspect of this library is the CC0 (Public Domain) license.
 * [Color](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Color)
 * [Strings and lists](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Strings-and-lists)
 * [Tangent Lines to a Circle](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Tangent-Lines-to-a-Circle)
-* Shapes
+* [Shapes](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Shapes)
 
 ***
 
