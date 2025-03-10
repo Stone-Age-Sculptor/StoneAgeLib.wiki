@@ -16,6 +16,9 @@ The roof() function is used to create a chamfer for the top and bottom. The part
 | angle_top | The angle for the top chamfer. Overrides the common angle. |
 | angle_bottom | The angle for the bottom chamfer. Overrides the common angle. |
 
+The function below "outward_bevel_extrude()" might be included in the chamfer_extrude() function in the future. A negative chamfer will turn into a inward bevel and a positive value will make an outward bevel, similar to the cylinder_fillet() of this library.  
+That means that if you use this function, you have to negate the chamfer values with a future version of the library.
+
 ### outward_bevel_extrude(height,bevel,bevel_top,bevel_bottom)
 | Parameter | Description |
 | --- | --- |
@@ -23,8 +26,6 @@ The roof() function is used to create a chamfer for the top and bottom. The part
 | bevel | The common amount for the outward bevel. Default no bevel. |
 | bevel_top | The outward bevel for the top. Overrides the common bevel. |
 | bevel_bottom | the outward bevel for the bottom. Overrides the common bevel. |
-
-The outward_bevel_extrude() might be included in the chamfer_extrude() function in the future. A negative chamfer will turn to a outward bevel.
 
 Example script for both functions: [DemonstrationChamfer.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationChamfer.scad)
 
