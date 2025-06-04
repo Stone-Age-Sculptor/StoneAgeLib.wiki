@@ -33,10 +33,11 @@ A list with numbers is returned.
 
 The ShuffleList function returns the list and with all the elements shuffled in a random way.
 
-### vector_add_2D(v)
+### vector_add(v)
 
 This function adds vectors together. Each element is the addition of all the previous elements.  
-Suppose that there are many separate vectors and a list of points of all the vectors together has to be drawn.
+Suppose that there are many separate vectors and a list of points of all the vectors together has to be drawn.  
+The function works on lists in both 2D and 3D.
 
 ### ReverseList(list)
 
