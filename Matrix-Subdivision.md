@@ -1,4 +1,4 @@
-The Matrix Subdivision functions makes it possible to create a free form shapes (there are limitations).  
+The Matrix Subdivision functions makes it possible to create free form shapes (there are limitations).  
 The matrix is a two-dimensional array with 3D points in rows and columns. The 3D points are the control points for the subdivision.  
 The functions might change in the future. At this moment, it is only a first test.
 
