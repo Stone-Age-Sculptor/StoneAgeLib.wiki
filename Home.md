@@ -10,7 +10,7 @@ An important aspect of this library is the CC0 (Public Domain) license.
 * [Subdivision Font](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Subdivision-Font)
 * [Turtle](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Turtle)
 * [Smoothing](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Smoothing) (subdivision, rounding, inverse minkowski)
-* [Matrix Subdivision](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/MatrixSubdivision) (subdivision using a matrix for control points)
+* [Matrix Subdivision](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Matrix-Subdivision) (subdivision using a matrix for control points)
 * [Shadow2D](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Shadow2D)
 * [7-Segment Display](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/7‐Segment-Display)
 * [Perspective](https://github.com/Stone-Age-Sculptor/StoneAgeLib/wiki/Perspective)
