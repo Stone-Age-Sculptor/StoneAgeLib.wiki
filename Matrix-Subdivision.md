@@ -1,6 +1,7 @@
+## Introduction
+
 The Matrix Subdivision functions makes it possible to create free form shapes (there are limitations).  
-The matrix is a two-dimensional array with 3D points in rows and columns. The 3D points are the control points for the subdivision.  
-The functions might change in the future. At this moment, it is only a first test.
+The matrix is a two-dimensional array with 3D points in rows and columns. The 3D points are the control points for the subdivision.
 
 Advantages:
 
@@ -11,7 +12,13 @@ Disadvantages:
 
 * With only a few control points, the details of the resulting shape are limited.
 * With many control points, it is not easy to align all the points for a smooth result.
-* It is not a 3D subdivision. By using a matrix, the possible shapes are limited. 
+* It is not a 3D subdivision. By using a matrix, the possible shapes are limited.
+
+## Future
+
+At this moment, it is only a first test and the functions might change in the future.
+While using these functions, I had to create extra functions to help with the design. 
+The BOSL2 library has already all those functions. Therefore I strongly suggest to use the BOSL2 library: https://github.com/BelfrySCAD/BOSL2 and have a look at the NURBS surface which works in the same way.
 
 ## Functions
 
