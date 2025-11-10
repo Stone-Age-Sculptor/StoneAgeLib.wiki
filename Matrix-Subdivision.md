@@ -74,7 +74,12 @@ The result is an array of points and faces for a polyhedron.
 | --- | --- |
 | matrix | A matrix with 3D coordinates as rows and columns. They represent a surface or tube in 3D. It can be a subdivided matrix. |
 | height | The thickness. |
-| center | A matrix with 3D coordinates as rows and columns. They represent a surface or tube in 3D. It can be a subdivided matrix. |
+| center | Either extrude in one direction (center = false), or in both directions (center = true). |
+
+Example script: [DemonstrationMatrixVolume.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationMatrixVolume.scad)  
+This example creates a surface of a horse saddle and then it is given a thickness and turned into points and faces for a polyhedron:
+
+<img width="952" height="817" alt="DemonstrationMatrixVolume" src="https://github.com/user-attachments/assets/e1eb909a-5e91-4830-89d9-d2d9cb37872b" />
 
 ### MatrixAddMirror(list)
 
