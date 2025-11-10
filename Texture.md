@@ -21,9 +21,9 @@ The same function with the same parameters, but a 2D shape is returned. The para
 
 Example script: [DemonstrationTexture.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationTexture.scad)
 
-The picture below shows the FlexHex() on the left, the Dimples() in the middle and the Crease2D() on the right.
+The picture below shows the FlexHex() on the upper-left, the Dimples() in the middle and the Crease2D() on the right. Below that the Granules() and the SteelPlate().
 
-![DemonstrationTexture](https://github.com/user-attachments/assets/162f7c7e-c47d-4911-98f1-83697df1424e)
+<img width="968" height="658" alt="DemonstrationTexture" src="https://github.com/user-attachments/assets/6031b09f-28f6-47be-acf9-2dd2ccd06de5" />
 
 ### Dimples(xsize,ysize,density)
 
