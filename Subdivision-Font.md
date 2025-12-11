@@ -28,7 +28,7 @@ The function text_subdivision() is somewhat similar to the text() function of Op
 | method | The method for subdivision. At this moment there are two methods: "1path" and "weightedpath". |
 | smooth | The number of iterations for the subdivision. A value of 2 is coarse, a value of 5 is more than enough. |
 | fontdefinition | A list of user font definitions. |
-| custom | Set to true to render the shapes of the characters with a custom function. Default false. An example is in the library file "font.scad". It is for future use, for example to make rough irregular shapes. |
+| custom | Set to true to render the shapes of the characters with a custom function. Default false. An example is in the library file "font.scad". It is for advanced usage, for example to make rough irregular shapes. |
 
 Example script: [DemonstrationFont.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationFont.scad)  
 The script shows this result:
@@ -108,6 +108,13 @@ Result:
 The blue text "Hello" shows the text in a normal way.  
 The green "Hello" has the "H" and the "o" replaced by custom definitions.  
 The red wave shape makes use of a private UTF-8 character in a custom font definition.
+
+The default shape to make the letters of the font is a circle in 2D. The "custom" parameter can be used for a custom shape, in 2D or in 3D.  
+Example script: [DemonstrationFontCustomRender.scad](https://github.com/Stone-Age-Sculptor/StoneAgeLib/blob/main/examples/DemonstrationFontCustomRender.scad)
+
+Result:
+
+<img width="1565" height="849" alt="DemonstrationFontCustomRender" src="https://github.com/user-attachments/assets/c4722f67-f25f-47f9-bb0a-8059d6d11ebe" />
 
 ## Other fonts that are created in OpenSCAD
 
