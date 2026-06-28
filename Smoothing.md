@@ -111,7 +111,7 @@ Result of the example:
 
 ![wikiInverseMinkowski](https://github.com/user-attachments/assets/7c24a7a5-61a5-4388-8ee3-c9b449f4195b)
 
-### Fillet by intersection of complementary growing of shapes
+### Fillet by intersection of complementary growing shapes
 
 It is possible to create a fillet in 2D and 3D by a number of hull() over the intersection() of complementary growing shapes. The result is not always a good fillet, but it can be useful way to create a fillet in OpenSCAD.  
 I used the method here in an attachment for a vacuum cleaner (the red part is the fillet):
@@ -120,7 +120,7 @@ I used the method here in an attachment for a vacuum cleaner (the red part is th
 
 **Origin of the method:**
 
-I think that the method is created by a number of people and that the method is a common method. It is made for different CAD software. OpenSCAD has a fast "offset()" function for 2D shapes and a slow "minkowski()" function for 3D shapes.  
+I think that the method is created by a number of people and that the method is a common method. It is made for different CAD software. OpenSCAD has a fast "offset()" function to grow a 2D shape and a slow "minkowski()" function to grow 3D shapes.  
 The slow minkowski() function can be avoided when the growing of the 3D shapes is part of the design.
 
 User TakeItAndRun at Thingiverse showed how to use it in 2D with OpenSCAD in 2014: https://www.thingiverse.com/thing:422252  
