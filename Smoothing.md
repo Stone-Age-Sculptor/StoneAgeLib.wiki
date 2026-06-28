@@ -111,4 +111,88 @@ Result of the example:
 
 ![wikiInverseMinkowski](https://github.com/user-attachments/assets/7c24a7a5-61a5-4388-8ee3-c9b449f4195b)
 
+### Fillet by intersection of complementary growing of shapes
+
+It is possible to create a fillet in 2D and 3D by a number of hull() over the intersection() of complementary growing shapes. The result is not always a good fillet, but it can be useful way to create a fillet in OpenSCAD.  
+I used the method here in an attachment for a vacuum cleaner (the red part is the fillet):
+
+<img width="1226" height="523" alt="Fillet by complementary growing" src="https://github.com/user-attachments/assets/b97f28c3-a239-4a22-8950-379d301edfd6" />
+
+**Origin of the method:**
+
+I think that the method is created by a number of people and that the method is a common method. It is made for different CAD software. OpenSCAD has a fast "offset()" function for 2D shapes and a slow "minkowski()" function for 3D shapes.  
+The slow minkowski() function can be avoided when the growing of the 3D shapes is part of the design.
+
+User TakeItAndRun at Thingiverse showed how to use it in 2D with OpenSCAD in 2014: https://www.thingiverse.com/thing:422252  
+It is based on a method from 2013 by "Cake Baby" which is in the Internet Archive: https://web.archive.org/web/20130416020150/http://sozvyezdami.wordpress.com/  
+The "unionRound" by Torleif Ceder was shown in 2021: https://www.reddit.com/r/openscad/comments/p43xqc/unionround_module/ and https://www.thingiverse.com/thing:4932117  
+User sprabhakar2006 on Github allowed me to call it the "SPrabhakar method" and use it in my Public Domain library: https://github.com/sprabhakar2006/openSCAD/issues/2
+
+**A simple example in 2D:**
+
+```
+step = 0.1;
+amplitude = 15;
+
+color("LawnGreen")
+  square([80,12],center=true);
+
+color("SkyBlue")
+  translate([0,27])
+    circle(20);
+
+color("Red",0.3)
+  for(i=[0:step:1-step])
+    hull()
+      for(j=[i,i+step])
+        intersection()
+        {
+          offset(amplitude*j*j)
+            square([80,12],center=true);
+          offset(amplitude*(1-j)*(1-j))
+            translate([0,27])
+              circle(20);
+        }
+```
+
+<img width="920" height="596" alt="Fillet 2D" src="https://github.com/user-attachments/assets/a446dbde-c7fe-40b0-a0a7-7e0392881021" />
+
+This example does not only make a fillet, it also connects two parts that do not touch. I choose a quadratic function for the curve. That could also be written as `pow(j,2)` or with a steeper curve with `pow(j,3)`.
+
+**A simple example in 3D:**
+
+An example in 3D with minkowski() to grow the shapes can be very slow.
+That can be avoided if the shapes are in a module and a 'grow' parameter is used to grow that shape, which is much faster. The consequence is that this method can not be put in a library.
+
+```
+$fn = 100;
+step = 0.1;
+amplitude = 15;
+
+Shape1();
+Shape2();
+
+color("Red",0.7)
+  for(i=[0:step:1-step])
+    hull()
+      for(j=[i,i+step])
+        intersection()
+        {
+          Shape1(amplitude*j*j);
+          Shape2(amplitude*(1-j)*(1-j));
+        }
+
+module Shape1(grow=0)
+{
+  sphere(30+grow);
+}
+
+module Shape2(grow=0)
+{
+  cube([150,20+grow,20+grow],center=true);
+}
+```
+
+<img width="1438" height="766" alt="Fillet 3D" src="https://github.com/user-attachments/assets/0fabfab5-dbe7-4683-aaba-1e90fb7328d0" />
+
 
