@@ -113,7 +113,7 @@ Result of the example:
 
 ### Fillet by intersection of complementary growing shapes
 
-It is possible to create a fillet in 2D and 3D by a number of hull() over the intersection() of complementary growing shapes. The result is not always a good fillet, but it can be useful way to create a fillet in OpenSCAD.  
+It is possible to create a fillet in 2D and 3D by a number of hull() over the intersection() of complementary growing shapes. The usage is limited and if it works, then the result is not always a good fillet. However, there are still enough situations where it is a useful way to create a fillet in OpenSCAD.  
 I used the method here in an attachment for a vacuum cleaner (the red part is the fillet):
 
 <img width="613" height="262" alt="Fillet by complementary growing" src="https://github.com/user-attachments/assets/a5de191e-d519-4e20-8c7d-ff0d6cbf9278" />
