@@ -195,6 +195,6 @@ module Shape2(grow=0)
 
 <img width="880" height="600" alt="Fillet 3D" src="https://github.com/user-attachments/assets/00abacd0-2334-4ca8-bdd0-12677c84a364" />
 
-
-
+Notice how the sharp corner of the bar stays sharp until it reaches the sphere. That is because the bar stays sharp when grown.  
+If the bar would grow with minkowski() using a sphere, then the sharp edges would disappear sooner and the result would look better.
 
