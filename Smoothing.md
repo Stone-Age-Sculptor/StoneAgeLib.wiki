@@ -157,7 +157,7 @@ color("Red",0.3)
 
 <img width="920" height="596" alt="Fillet 2D" src="https://github.com/user-attachments/assets/a446dbde-c7fe-40b0-a0a7-7e0392881021" />
 
-This example does not only make a fillet, it also connects two parts that do not touch. I choose a quadratic function for the curve. That could also be written as `pow(j,2)` or with a steeper curve with `pow(j,3)`.
+This example does not only make a fillet, it also connects two parts that do not touch. I choose a quadratic function for the curve. That could also be written as `pow(j,2)` and `pow(1-j,2)` or with a higher power factor for a steeper curve. Reasonable values are 1.6 to 3.0.
 
 **A simple example in 3D:**
 
