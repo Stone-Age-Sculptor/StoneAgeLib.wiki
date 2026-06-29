@@ -200,5 +200,44 @@ module Shape2(grow=0)
 <img width="880" height="600" alt="Fillet 3D" src="https://github.com/user-attachments/assets/00abacd0-2334-4ca8-bdd0-12677c84a364" />
 
 Notice how the sharp corner of the bar stays sharp until it reaches the sphere. That is because the bar stays sharp when grown.  
-If the bar would grow with minkowski() using a sphere, then the sharp edges would disappear sooner and the result would look better.
+If the bar would grow with minkowski() using a sphere, then the sharp edges would disappear sooner and the result would look better.  
+In this specific example, it is possible to make the perfect blending shape, even without the minkowski() filter. When the bar is made from an extruded square, then the square can be grown by offset() giving it rounded corners:
+
+```
+$fn = 150;
+step = 0.02;
+amplitude = 15;
+
+render()
+{
+  Shape1();
+  Shape2();
+
+  for(i=[0:step:1-step])
+    hull()
+      for(j=[i,i+step])
+        intersection()
+        {
+          Shape1(amplitude*j*j);
+          Shape2(amplitude*(1-j)*(1-j));
+        }
+}
+
+module Shape1(grow=0)
+{
+  sphere(30+grow);
+}
+
+module Shape2(grow=0)
+{
+  rotate([0,90,0])
+    linear_extrude(150,center=true)
+      offset(grow)
+        square(20,center=true);
+}
+```
+
+<img width="936" height="620" alt="Fillet 3D perfect" src="https://github.com/user-attachments/assets/ad88eb6c-25c9-49e5-a2e5-1b5a6763c6e3" />
+
+
 
