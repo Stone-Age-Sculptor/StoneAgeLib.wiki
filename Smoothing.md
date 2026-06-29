@@ -237,7 +237,6 @@ module Shape2(grow=0)
 }
 ```
 
-<img width="936" height="620" alt="Fillet 3D perfect" src="https://github.com/user-attachments/assets/ad88eb6c-25c9-49e5-a2e5-1b5a6763c6e3" />
+<img width="768" height="522" alt="Fillet 3D perfect" src="https://github.com/user-attachments/assets/97dc0103-0c33-4936-ace1-e263a48059d7" />
 
-
-
+That is what this method is about: Finding the right combination of how both the parts will interact, and sometimes it will work and create a nice 3D fillet.
