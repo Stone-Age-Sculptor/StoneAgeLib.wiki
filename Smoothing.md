@@ -123,10 +123,14 @@ I used the method here in an attachment for a vacuum cleaner (the red part is th
 I think that the method is created by a number of people and that the method is a common method. It is made for different CAD software. OpenSCAD has a fast "offset()" function to grow a 2D shape and a slow "minkowski()" function to grow 3D shapes.  
 The slow minkowski() function can be avoided when the growing of the 3D shapes is part of the design.
 
-User TakeItAndRun at Thingiverse showed how to use it in 2D with OpenSCAD in 2014: https://www.thingiverse.com/thing:422252  
-It is based on a method from 2013 by "Cake Baby" which is in the Internet Archive: https://web.archive.org/web/20130416020150/http://sozvyezdami.wordpress.com/  
-The "unionRound" by Torleif Ceder was shown in 2021: https://www.reddit.com/r/openscad/comments/p43xqc/unionround_module/ and https://www.thingiverse.com/thing:4932117  
-User sprabhakar2006 on Github allowed me to call it the "SPrabhakar method" and use it in my Public Domain library: https://github.com/sprabhakar2006/openSCAD/issues/2
+* User TakeItAndRun at Thingiverse showed how to use it in 2D with OpenSCAD in 2014: https://www.thingiverse.com/thing:422252 It is based on a method from 2013 by "Cake Baby" which is in the Internet Archive: https://web.archive.org/web/20130416020150/http://sozvyezdami.wordpress.com/
+* The "unionRound" by Torleif Ceder was shown in 2021: https://www.reddit.com/r/openscad/comments/p43xqc/unionround_module/ and https://www.thingiverse.com/thing:4932117
+* User Parkinbot uses the scale() function instead of minkowski() to grow a shape: https://www.thingiverse.com/thing:7240682
+* User sprabhakar2006 on Github allowed me to call it the "SPrabhakar method" and use it in my Public Domain library: https://github.com/sprabhakar2006/openSCAD/issues/2
+* ...and there are many others.
+
+> [!NOTE]
+> When using the BOSL2 library, then the "prism connector" can be used for a 3D fillet: https://github.com/BelfrySCAD/BOSL2/wiki/rounding.scad#module-prism_connector
 
 **A simple example in 2D:**
 
