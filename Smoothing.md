@@ -126,6 +126,7 @@ The slow minkowski() function can be avoided when the growing of the 3D shapes i
 * User TakeItAndRun at Thingiverse showed how to use it in 2D with OpenSCAD in 2014: https://www.thingiverse.com/thing:422252 It is based on a method from 2013 by "Cake Baby" which is in the Internet Archive: https://web.archive.org/web/20130416020150/http://sozvyezdami.wordpress.com/
 * The "unionRound" by Torleif Ceder was shown in 2021: https://www.reddit.com/r/openscad/comments/p43xqc/unionround_module/ and https://www.thingiverse.com/thing:4932117
 * User Parkinbot uses the scale() function instead of minkowski() to grow a shape: https://www.thingiverse.com/thing:7240682
+* Charthulius Wheezer made a video about it in 2026: https://youtu.be/RQBW7Mk02NM
 * User sprabhakar2006 on Github allowed me to call it the "SPrabhakar method" and use it in my Public Domain library: https://github.com/sprabhakar2006/openSCAD/issues/2
 * ...and there are many others.
 
