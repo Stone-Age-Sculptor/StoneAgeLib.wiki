@@ -120,7 +120,7 @@ I used the method here in an attachment for a vacuum cleaner (the red part is th
 
 **Origin of the method:**
 
-I think that the method is created by a number of people and that the method is a common method. It is made for different CAD software. OpenSCAD has a fast "offset()" function to grow a 2D shape and a slow "minkowski()" function to grow 3D shapes.  
+I think that the method is created by a number of people and that the method is a common method. The same method is also used with other CAD software. OpenSCAD has a fast "offset()" function to grow a 2D shape and a slow "minkowski()" function to grow 3D shapes.  
 The slow minkowski() function can be avoided when the growing of the 3D shapes is part of the design.
 
 * User TakeItAndRun at Thingiverse showed how to use it in 2D with OpenSCAD in 2014: https://www.thingiverse.com/thing:422252 It is based on a method from 2013 by "Cake Baby" which is in the Internet Archive: https://web.archive.org/web/20130416020150/http://sozvyezdami.wordpress.com/
