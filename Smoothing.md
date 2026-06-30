@@ -241,3 +241,9 @@ module Shape2(grow=0)
 <img width="768" height="522" alt="Fillet 3D perfect" src="https://github.com/user-attachments/assets/97dc0103-0c33-4936-ace1-e263a48059d7" />
 
 That is what this method is about: Finding the right combination of how both the parts will interact, and sometimes it will work and create a nice 3D fillet.
+
+**Other methods for a 3D fillet in OpenSCAD**
+
+The BOSL2 library is (as always) probably the best option.  
+It is possible to create 3D fillets with "marching cubes". That has also all the disadvantages of marching cubes, such as a rough result and many calculation.  
+A practical solution can be post-processing in other CAD software. For example Blender is good for a overall smoothing.
