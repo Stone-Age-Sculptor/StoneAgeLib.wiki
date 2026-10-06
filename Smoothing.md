@@ -40,7 +40,13 @@ The Subdivision() function takes a list of points (often called "control points"
 | divisions | The number of iterations, 0 is no subdivision, 2 is okay for small parts, 5 is more than enough. |
 | method | The selected method for subdivision, either for a closed polygon or a open path. |
 
-The methods for subdivision are: "1", "chaikin", "cubic" and "fit". The "1" is a basic 1,1 subdivision and the "cubic" is my own subdivision. I tinkered with the values until the four points of a square results into a circle and called it "cubic".
+The methods for subdivision are:
+* "1", a basic 1,1 subdivision.
+* "chaikin", a faster version of the 1,1 subdivision.
+* "cubic", my own subdivision. I tinkered with the values until the four points of a square results into a circle and I called it "cubic".
+* "fit", my own method where the curve goes through the original points. It can have a overshoot.
+* "cat", a simplified Catmull-Rom subdivision where the curve goes through the original point with less overshoot. It is so much simplified that it is a semi-Catmull-Rom subdivision.
+
 For an open path, the text "path" is added to the method, for example "1path" and "cubicpath".
 
 Usage:
@@ -59,9 +65,13 @@ In the picture below is the test shape at the top, in the middle is subdivision 
 
 ![wikiSubdivision](https://github.com/user-attachments/assets/99521292-e78a-4437-8b21-a781658595b8)
 
-The subdivision method called "fit" makes a curve through the original points and tries to add new points for a smooth curve. Below is shown that the pointy spike causes a large overshoot.
+The subdivision method called "fit" makes a curve through the original points and tries to add new points for a smooth curve. It is my own method and below is shown that the pointy spike causes a large overshoot.
 
 <img width="652" height="816" alt="subdivision_fit" src="https://github.com/user-attachments/assets/7e3097d2-02d5-4911-981d-8f21974f3093" />
+
+The subdivision method "cat" is a semi-Catmull-Rom subdivision where the curve goes through the original points and does have almost no overshoot.
+
+<img width="928" height="714" alt="wikiSubdivision_SemiCatmullRom" src="https://github.com/user-attachments/assets/0189e911-b86a-43e1-b17f-d9eb4383e90d" />
 
 > [!NOTE]
 > The [library UB.scad](https://github.com/UBaer21/UB.scad) has a Rund() function that can set the edges of a polygon to chamfer or fillet.
