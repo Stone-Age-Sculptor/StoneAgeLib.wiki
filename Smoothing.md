@@ -248,6 +248,6 @@ That is what this method is about: Finding the right combination of how both the
 
 **Other methods for a 3D fillet in OpenSCAD**
 
-The BOSL2 library is (as always) probably the best option.  
-It is possible to create 3D fillets with "marching cubes". That has also all the disadvantages of marching cubes, such as a rough result and many calculation.  
-A practical solution can be post-processing in other CAD software. For example Blender is good for a overall smoothing.
+* The BOSL2 library is (as always) probably the best option.  
+* It is possible to create 3D fillets with "marching cubes". That has also all the disadvantages of marching cubes, such as a rough result and many calculation.  
+* A practical solution can be post-processing in other CAD software. For example Blender is good for a overall smoothing.
