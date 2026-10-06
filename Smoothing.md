@@ -37,11 +37,11 @@ The Subdivision() function takes a list of points (often called "control points"
 | Parameter | Description |
 | --- | --- |
 | list | The input list with 2D or 3D control points. |
-| divisions | The number of iterations, 2 is okay for small parts, 5 is more than enough. |
+| divisions | The number of iterations, 0 is no subdivision, 2 is okay for small parts, 5 is more than enough. |
 | method | The selected method for subdivision, either for a closed polygon or a open path. |
 
-There are two methods for subdivision: "1" or "weighted". The "1" is a basic 1,1 subdivision and the "weighted" is my own subdivision. I tinkered with the values until the four points of a square results into a circle and called it "weighted".
-For an open path, the method is "1path" or "weightedpath".
+The methods for subdivision are: "1", "chaikin", "cubic" and "fit". The "1" is a basic 1,1 subdivision and the "cubic" is my own subdivision. I tinkered with the values until the four points of a square results into a circle and called it "cubic".
+For an open path, the text "path" is added to the method, for example "1path" and "cubicpath".
 
 Usage:
 
@@ -50,14 +50,18 @@ include <StoneAgeLib/StoneAgeLib.scad>
 
 test_shape = [[-10,-10],[0,0],[7,0],[7,5],[7.5,5],[7.5,0],[8,0],[8,5],[11,5],[11,0],[14,0],[14,5],[16,5],[16,0],[18,0],[18,5],[5,12],[5,8],[6,6],[4,1],[0,5]];
 
-shape_weighted = Subdivision(test_shape, divisions=4, method="weighted");
+shape_cubic = Subdivision(test_shape, divisions=4, method="cubic");
 
-polygon(shape_weighted);
+polygon(shape_cubic);
 ```
 
-In the picture below is the test shape at the top, in the middle is subdivision with the method "1" and at the bottom the method "weighted". There is not a big difference between the methods, but difference shows clearly with large letters of the [Subdivision Font](Subdivision-Font).
+In the picture below is the test shape at the top, in the middle is subdivision with the method "1" and at the bottom the method "cubic". There is not a big difference between the methods, but difference shows clearly with large letters of the [Subdivision Font](Subdivision-Font).
 
 ![wikiSubdivision](https://github.com/user-attachments/assets/99521292-e78a-4437-8b21-a781658595b8)
+
+The subdivision method called "fit" makes a curve through the original points and tries to add new points for a smooth curve. Below is shown that the pointy spike causes a large overshoot.
+
+<img width="652" height="816" alt="subdivision_fit" src="https://github.com/user-attachments/assets/7e3097d2-02d5-4911-981d-8f21974f3093" />
 
 > [!NOTE]
 > The [library UB.scad](https://github.com/UBaer21/UB.scad) has a Rund() function that can set the edges of a polygon to chamfer or fillet.
